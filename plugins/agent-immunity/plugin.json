@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agent-immunity",
+  "version": "0.0.0",
+  "description": "Interpret evidence-backed Agent Immunity inventory, findings, snapshot comparisons, and change previews.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Agent Immunity",
+        "shortDescription": "Audit agent changes with evidence",
+        "longDescription": "Inspect local-first AI environment inventory, findings, relationships, and proposed changes without duplicating the audit engine in prompts.",
+        "developerName": "Agent Immunity contributors",
+        "category": "Developer Tools",
+        "capabilities": ["Read"],
+        "defaultPrompt": [
+          "Audit my authorized AI environment and explain each finding with evidence.",
+          "Preview this proposed agent configuration change and preserve unknowns."
+        ]
+      }
+    }
+  }
+}

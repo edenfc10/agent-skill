@@ -1,0 +1,10 @@
+{
+  "name": "@agent-immunity/adapters",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@agent-immunity/contracts": "workspace:*"
+  }
+}

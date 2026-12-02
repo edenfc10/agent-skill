@@ -1,0 +1,41 @@
+{
+  "name": "agent-immunity",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-based compatibility and security auditing for AI agents.",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.25.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "demo": "node --import tsx apps/cli/src/index.ts scan tests/fixtures/environment/baseline --json",
+    "demo:preview": "node --import tsx apps/cli/src/index.ts preview tests/fixtures/environment/baseline tests/fixtures/environment/proposed --json",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.11",
+    "eslint": "10.0.1",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "@agent-immunity/adapters": "workspace:*",
+    "@agent-immunity/contracts": "workspace:*",
+    "@agent-immunity/core": "workspace:*",
+    "@agent-immunity/rules": "workspace:*",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}
