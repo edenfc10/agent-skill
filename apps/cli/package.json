@@ -1,0 +1,9 @@
+{
+  "name": "@agent-immunity/cli",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@agent-immunity/core": "workspace:*"
+  }
+}
